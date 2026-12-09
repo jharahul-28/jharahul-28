@@ -1,8 +1,14 @@
+
 # Rahul Jha
 
-\<h3 align="center">Software Engineer | Java • Spring Boot • Distributed Systems • Full Stack\</h3>
+<h3 align="center">Software Engineer | Java • Spring Boot • Distributed Systems • Full Stack</h3>
 
-\<p align="center">   \<a href="[https://linkedin.com/in/jharahul28](https://linkedin.com/in/jharahul28)">\<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />\</a>   \<a href="[https://github.com/jharahul-28](https://github.com/jharahul-28)">\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />\</a>   \<a href="mailto\:rahuljha84211\@gmail.com">\<img src="[https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-EA4335?style=for-the-badge\&logo=gmail\&logoColor=white)" />\</a>   \<a href="[https://portfolio-rahuljha.netlify.app](https://portfolio-rahuljha.netlify.app)">\<img src="[https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge\&logo=googlechrome\&logoColor=white)" />\</a> \</p>
+<p align="center">
+  <a href="https://linkedin.com/in/jharahul28"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://github.com/jharahul-28"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /></a>
+  <a href="mailto:rahuljha84211@gmail.com"><img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" /></a>
+  <a href="https://portfolio-rahuljha.netlify.app"><img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=googlechrome&logoColor=white" /></a>
+</p>
 
 ---
 
@@ -33,47 +39,53 @@ Currently exploring the intersection of **distributed systems, backend engineeri
 
 ### Languages
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white](https://img.shields.io/badge/Java-ED8B00?style=flat-square\&logo=openjdk\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square\&logo=javascript\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/SQL-4479A1?style=flat-square\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white](https://img.shields.io/badge/C++-00599C?style=flat-square\&logo=cplusplus\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white" />
+</p>
 
 ### Backend & Distributed Systems
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white](https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square\&logo=springboot\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white](https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square\&logo=springsecurity\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white](https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square\&logo=spring\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white](https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square\&logo=apachekafka\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white](https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square\&logo=postman\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white](https://img.shields.io/badge/WebSockets-010101?style=flat-square\&logo=socketdotio\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white](https://img.shields.io/badge/Hibernate-59666C?style=flat-square\&logo=hibernate\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Security-6DB33F?style=flat-square&logo=springsecurity&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Cloud-6DB33F?style=flat-square&logo=spring&logoColor=white" />
+  <img src="https://img.shields.io/badge/Apache_Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white" />
+  <img src="https://img.shields.io/badge/REST_APIs-FF6C37?style=flat-square&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" />
+  <img src="https://img.shields.io/badge/Hibernate-59666C?style=flat-square&logo=hibernate&logoColor=white" />
+</p>
 
 ### Frontend & Mobile
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black](https://img.shields.io/badge/React_Native-61DAFB?style=flat-square\&logo=react\&logoColor=black)" />
-&#x20; \<img src="[https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white](https://img.shields.io/badge/Next.js-000000?style=flat-square\&logo=nextdotjs\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white](https://img.shields.io/badge/Expo-000020?style=flat-square\&logo=expo\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square\&logo=typescript\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/React_Native-61DAFB?style=flat-square&logo=react&logoColor=black" />
+  <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/Expo-000020?style=flat-square&logo=expo&logoColor=white" />
+</p>
 
 ### Databases & Caching
 
-\<p>
-&#x20; \<img src="[https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square\&logo=postgresql\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white](https://img.shields.io/badge/Redis-DC382D?style=flat-square\&logo=redis\&logoColor=white)" />
-&#x20; \<img src="[https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white](https://img.shields.io/badge/pgvector-336791?style=flat-square\&logo=postgresql\&logoColor=white)" />
-\</p>
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" />
+  <img src="https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white" />
+  <img src="https://img.shields.io/badge/pgvector-336791?style=flat-square&logo=postgresql&logoColor=white" />
+</p>
 
 ### DevOps, Testing & Observability
 
-\<p>   \<img src="[https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white](https://img.shields.io/badge/Docker-2496ED?style=flat-square\&logo=docker\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square\&logo=githubactions\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white](https://img.shields.io/badge/Prometheus-E6522C?style=flat-square\&logo=prometheus\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white](https://img.shields.io/badge/Grafana-F46800?style=flat-square\&logo=grafana\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white](https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square\&logo=opentelemetry\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white](https://img.shields.io/badge/JUnit5-25A162?style=flat-square\&logo=junit5\&logoColor=white)" /> \</p>
+<p>
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" />
+  <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" />
+  <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" />
+  <img src="https://img.shields.io/badge/OpenTelemetry-000000?style=flat-square&logo=opentelemetry&logoColor=white" />
+  <img src="https://img.shields.io/badge/JUnit5-25A162?style=flat-square&logo=junit5&logoColor=white" />
+</p>
 
 ### Architecture & Engineering Concepts
 
@@ -87,7 +99,7 @@ Currently exploring the intersection of **distributed systems, backend engineeri
 
 **Java 21 · Spring Boot · Spring Cloud · Kafka · PostgreSQL · Redis · Docker**
 
-
+[![GitHub](https://img.shields.io/badge/GitHub-PayStream-181717?style=flat-square&logo=github)](https://github.com/jharahul-28/PayStream)
 
 A distributed payment processing platform designed around reliable transaction processing, event-driven communication, and financial consistency.
 
@@ -106,7 +118,7 @@ A distributed payment processing platform designed around reliable transaction p
 
 **Java 21 · Spring Boot · Spring AI · PostgreSQL · pgvector · LLMs**
 
-
+[![GitHub](https://img.shields.io/badge/GitHub-ReguLens-181717?style=flat-square&logo=github)](https://github.com/jharahul-28/ReguLens)
 
 An enterprise compliance intelligence platform for querying regulatory documents with hybrid information retrieval and auditable responses.
 
@@ -177,12 +189,12 @@ A frontend platform for orchestrating DevSecOps workflows and managing security 
 
 ## Achievements
 
-| Achievement                        | Recognition                                              |
-| ---------------------------------- | -------------------------------------------------------- |
+| Achievement | Recognition |
+|---|---|
 | Quarterly Brightest Beginner Award | GlobalLogic — company-wide recognition among new joiners |
-| Spotlight of the Month             | GlobalLogic — high-impact banking module migration       |
-| CodeChef Starters 130              | Rank 286 out of 30,000+ participants — Top 1% nationally |
-| Production Engineering             | Applications load-tested for 1,000+ concurrent users     |
+| Spotlight of the Month | GlobalLogic — high-impact banking module migration |
+| CodeChef Starters 130 | Rank 286 out of 30,000+ participants — Top 1% nationally |
+| Production Engineering | Applications load-tested for 1,000+ concurrent users |
 
 ---
 
@@ -200,9 +212,14 @@ A frontend platform for orchestrating DevSecOps workflows and managing security 
 
 ## GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=jharahul-28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true](https://github-readme-stats.vercel.app/api?username=jharahul-28\&show_icons=true\&theme=tokyonight\&hide_border=true\&count_private=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=jharahul-28&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=jharahul-28\&layout=compact\&theme=tokyonight\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=jharahul-28&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=jharahul-28&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=jharahul-28&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=jharahul-28\&theme=tokyonight\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=jharahul-28&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
@@ -212,8 +229,13 @@ I'm interested in backend engineering, distributed systems, and full-stack engin
 
 Always interested in discussing system design, Java, Spring Boot, Kafka, and building reliable software.
 
-\<p align="center">   \<a href="mailto\:rahuljha84211\@gmail.com">Email\</a> ·   \<a href="[https://linkedin.com/in/jharahul28](https://linkedin.com/in/jharahul28)">LinkedIn\</a> ·   \<a href="[https://github.com/jharahul-28](https://github.com/jharahul-28)">GitHub\</a> ·   \<a href="[https://portfolio-rahuljha.netlify.app](https://portfolio-rahuljha.netlify.app)">Portfolio\</a> \</p>
+<p align="center">
+  <a href="mailto:rahuljha84211@gmail.com">Email</a> ·
+  <a href="https://linkedin.com/in/jharahul28">LinkedIn</a> ·
+  <a href="https://github.com/jharahul-28">GitHub</a> ·
+  <a href="https://portfolio-rahuljha.netlify.app">Portfolio</a>
+</p>
 
-\<p align="center">
-&#x20; \<i>Building systems that scale, one commit at a time.\</i>
-\</p>
+<p align="center">
+  <i>Building systems that scale, one commit at a time.</i>
+</p>
